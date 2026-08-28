@@ -1,0 +1,22 @@
+{
+  "$schema": "metasynthesis-harness/manifest@0.1",
+  "note": "装机清单：新会话载入时逐项核对在位；缺失不硬撑，按「路径/预期/现状」三栏报人。",
+  "entries": [
+    {
+      "name": "接续现场笔记",
+      "path": "/absolute/path/to/field-notes.md",
+      "expected": "存在且滚动至最新",
+      "install": "",
+      "category": "memory",
+      "description": {"zh": "交接五栏笔记", "en": "five-section handoff notes"}
+    },
+    {
+      "name": "出入库登记簿",
+      "path": "/absolute/path/to/ledger.md",
+      "expected": "存在且逐行在账",
+      "install": "",
+      "category": "ledger",
+      "description": {"zh": "物证源之一", "en": "append-only registry"}
+    }
+  ]
+}
